@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://cpe7lwav7vlfp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fvlx"]
+bg_color = Color(0.626208, 0.240619, 0.609149, 1)
+
+[resource]
+Panel/styles/panel = SubResource("StyleBoxFlat_2fvlx")
+RichTextLabel/font_sizes/normal_font_size = 32
